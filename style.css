@@ -110,9 +110,9 @@ body {
 
 .brand-logo {
   width: 100%;
-  max-width: 190px;
-  margin: 0 auto 20px;
-  border-radius: 50%;
+  max-width: 380px;
+  margin: 0 auto 24px;
+  border-radius: 20px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--border);
 }
 
@@ -994,7 +994,13 @@ footer {
 /* ── Mobile ── */
 @media (max-width: 600px) {
   .card img { height: 160px; }
-  .shop-card img { height: 160px; }
+  .shop-card img,
+  .shop-card-placeholder { height: 160px; }
   .controls { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; }
-  .brand-logo { max-width: 160px; }
+  .brand-logo { max-width: 260px; }
+  .brand-hero { padding: 44px 0 36px; }
+}
+
+@media (max-width: 420px) {
+  .brand-logo { max-width: 220px; }
 }
